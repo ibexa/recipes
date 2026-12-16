@@ -4,6 +4,7 @@ Additional recipes can be found on the [Contrib Recipes Repository](https://gith
 
 | Package | Latest Recipe | Aliases |
 | --- | --- | --- |
+| [api-platform/core](https://packagist.org/packages/api-platform/core) | [4.2](../../../tree/main/api-platform/core/4.2) |  |
 | [ezsystems/behatbundle](https://packagist.org/packages/ezsystems/behatbundle) | [9.0.x-dev](../../../tree/main/ezsystems/behatbundle/9.0.x-dev) |  |
 | [ezsystems/date-based-publisher](https://packagist.org/packages/ezsystems/date-based-publisher) | [4.3](../../../tree/main/ezsystems/date-based-publisher/4.3) |  |
 | [ezsystems/doctrine-dbal-schema](https://packagist.org/packages/ezsystems/doctrine-dbal-schema) | [1.0](../../../tree/main/ezsystems/doctrine-dbal-schema/1.0) |  |
@@ -57,13 +58,15 @@ Additional recipes can be found on the [Contrib Recipes Repository](https://gith
 | [ibexa/admin-ui](https://packagist.org/packages/ibexa/admin-ui) | [6.0](../../../tree/main/ibexa/admin-ui/6.0) |  |
 | [ibexa/admin-ui-assets](https://packagist.org/packages/ibexa/admin-ui-assets) | [6.0](../../../tree/main/ibexa/admin-ui-assets/6.0) |  |
 | [ibexa/admin-ui-extras](https://packagist.org/packages/ibexa/admin-ui-extras) | [6.0](../../../tree/main/ibexa/admin-ui-extras/6.0) |  |
+| [ibexa/api-platform](https://packagist.org/packages/ibexa/api-platform) | [6.0](../../../tree/main/ibexa/api-platform/6.0) | `ibexa-api-platform`, `ibexaapiplatform` |
 | [ibexa/app-switcher](https://packagist.org/packages/ibexa/app-switcher) | [6.0](../../../tree/main/ibexa/app-switcher/6.0) |  |
 | [ibexa/behat](https://packagist.org/packages/ibexa/behat) | [6.0](../../../tree/main/ibexa/behat/6.0) |  |
 | [ibexa/calendar](https://packagist.org/packages/ibexa/calendar) | [6.0](../../../tree/main/ibexa/calendar/6.0) |  |
 | [ibexa/cart](https://packagist.org/packages/ibexa/cart) | [6.0](../../../tree/main/ibexa/cart/6.0) |  |
 | [ibexa/cdp](https://packagist.org/packages/ibexa/cdp) | [6.0](../../../tree/main/ibexa/cdp/6.0) | `cdp`, `ibexa-cdp`, `ibexacdp` |
 | [ibexa/checkout](https://packagist.org/packages/ibexa/checkout) | [6.0](../../../tree/main/ibexa/checkout/6.0) |  |
-| [ibexa/ckeditor-premium](https://packagist.org/packages/ibexa/ckeditor-premium) | [6.0](../../../tree/main/ibexa/ckeditor-premium/6.0) |  |
+| [ibexa/cohesivo](https://packagist.org/packages/ibexa/cohesivo) | [6.0](../../../tree/main/ibexa/cohesivo/6.0) | `cohesivo`, `ibexa-cohesivo`, `ibexacohesivo` |
+| [ibexa/cohesivo-commerce-sdk](https://packagist.org/packages/ibexa/cohesivo-commerce-sdk) | [6.0](../../../tree/main/ibexa/cohesivo-commerce-sdk/6.0) | `cohesivo-commerce-sdk`, `cohesivocommercesdk`, `ibexa-cohesivo-commerce-sdk`, `ibexacohesivocommercesdk` |
 | [ibexa/collaboration](https://packagist.org/packages/ibexa/collaboration) | [6.0](../../../tree/main/ibexa/collaboration/6.0) |  |
 | [ibexa/commerce](https://packagist.org/packages/ibexa/commerce) | [6.0](../../../tree/main/ibexa/commerce/6.0) | `cms-commerce`, `cmscommerce`, `commerce`, `dxp-commerce`, `dxpcommerce`, `ibexa-commerce`, `ibexacommerce` |
 | [ibexa/commerce-admin-ui](https://packagist.org/packages/ibexa/commerce-admin-ui) | [6.0](../../../tree/main/ibexa/commerce-admin-ui/6.0) |  |
@@ -120,7 +123,6 @@ Additional recipes can be found on the [Contrib Recipes Repository](https://gith
 | [ibexa/fieldtype-page](https://packagist.org/packages/ibexa/fieldtype-page) | [6.0](../../../tree/main/ibexa/fieldtype-page/6.0) |  |
 | [ibexa/fieldtype-query](https://packagist.org/packages/ibexa/fieldtype-query) | [6.0](../../../tree/main/ibexa/fieldtype-query/6.0) |  |
 | [ibexa/fieldtype-richtext](https://packagist.org/packages/ibexa/fieldtype-richtext) | [6.0](../../../tree/main/ibexa/fieldtype-richtext/6.0) |  |
-| [ibexa/fieldtype-richtext-rte](https://packagist.org/packages/ibexa/fieldtype-richtext-rte) | [6.0](../../../tree/main/ibexa/fieldtype-richtext-rte/6.0) |  |
 | [ibexa/form-builder](https://packagist.org/packages/ibexa/form-builder) | [6.0](../../../tree/main/ibexa/form-builder/6.0) |  |
 | [ibexa/graphql](https://packagist.org/packages/ibexa/graphql) | [6.0](../../../tree/main/ibexa/graphql/6.0) |  |
 | [ibexa/headless](https://packagist.org/packages/ibexa/headless) | [6.0](../../../tree/main/ibexa/headless/6.0) | `cms-headless`, `cmsheadless`, `dxp-headless`, `dxpheadless`, `headless`, `ibexa-headless`, `ibexaheadless` |
@@ -133,6 +135,7 @@ Additional recipes can be found on the [Contrib Recipes Repository](https://gith
 | [ibexa/integrated-help](https://packagist.org/packages/ibexa/integrated-help) | [6.0](../../../tree/main/ibexa/integrated-help/6.0) |  |
 | [ibexa/mcp](https://packagist.org/packages/ibexa/mcp) | [6.0](../../../tree/main/ibexa/mcp/6.0) |  |
 | [ibexa/measurement](https://packagist.org/packages/ibexa/measurement) | [6.0](../../../tree/main/ibexa/measurement/6.0) |  |
+| [ibexa/messenger](https://packagist.org/packages/ibexa/messenger) | [6.0](../../../tree/main/ibexa/messenger/6.0) |  |
 | [ibexa/migrations](https://packagist.org/packages/ibexa/migrations) | [6.0](../../../tree/main/ibexa/migrations/6.0) |  |
 | [ibexa/namespace-compatibility](https://packagist.org/packages/ibexa/namespace-compatibility) | [1.0](../../../tree/main/ibexa/namespace-compatibility/1.0) |  |
 | [ibexa/notifications](https://packagist.org/packages/ibexa/notifications) | [6.0](../../../tree/main/ibexa/notifications/6.0) |  |
@@ -171,4 +174,6 @@ Additional recipes can be found on the [Contrib Recipes Repository](https://gith
 | [ibexa/twig-components](https://packagist.org/packages/ibexa/twig-components) | [6.0](../../../tree/main/ibexa/twig-components/6.0) |  |
 | [ibexa/user](https://packagist.org/packages/ibexa/user) | [6.0](../../../tree/main/ibexa/user/6.0) |  |
 | [ibexa/version-comparison](https://packagist.org/packages/ibexa/version-comparison) | [6.0](../../../tree/main/ibexa/version-comparison/6.0) |  |
+| [ibexa/webhooks](https://packagist.org/packages/ibexa/webhooks) | [6.0](../../../tree/main/ibexa/webhooks/6.0) |  |
 | [ibexa/workflow](https://packagist.org/packages/ibexa/workflow) | [6.0](../../../tree/main/ibexa/workflow/6.0) |  |
+| [payum/payum-bundle](https://packagist.org/packages/payum/payum-bundle) | [2.4](../../../tree/main/payum/payum-bundle/2.4) |  |
