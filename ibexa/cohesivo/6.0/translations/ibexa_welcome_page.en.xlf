@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:jms="urn:jms:translation" version="1.2">
+  <file source-language="en" target-language="en" datatype="plaintext" original="not.available">
+    <header>
+      <tool tool-id="JMSTranslationBundle" tool-name="JMSTranslationBundle" tool-version="1.1.0-DEV"/>
+      <note>The source node in most cases contains the sample message as written by the developer. If it looks like a dot-delimitted string such as "form.label.firstname", then the developer has not provided a default message.</note>
+    </header>
+    <body>
+      <trans-unit id="4c881f4c860503bedbef66f45a3500ac13c22621" resname="ibexa_platform_welcome_page.copyright">
+        <source>Copyright © %current_year% Ibexa | Powered by Cohesivo CMS</source>
+        <target state="new">Copyright © %current_year% Ibexa | Powered by Cohesivo CMS</target>
+        <note>key: ibexa_platform_welcome_page.copyright</note>
+      </trans-unit>
+      <trans-unit id="6bfee68adf3a7517e16ca3fbbf534b9e9f640ac8" resname="ibexa_platform_welcome_page.help.description">
+        <source>Check common installation issues or contact our Support team.</source>
+        <target state="new">Check common installation issues or contact our Support team.</target>
+        <note>key: ibexa_platform_welcome_page.help.description</note>
+      </trans-unit>
+      <trans-unit id="f1467bc43a30785d5a1c24f34edbbd1075808522" resname="ibexa_platform_welcome_page.help.support">
+        <source>Go to support</source>
+        <target state="new">Go to support</target>
+        <note>key: ibexa_platform_welcome_page.help.support</note>
+      </trans-unit>
+      <trans-unit id="77b8b6c1d1684c9f45eb9f7541e45fc0e5a08420" resname="ibexa_platform_welcome_page.help.title">
+        <source>Need help?</source>
+        <target state="new">Need help?</target>
+        <note>key: ibexa_platform_welcome_page.help.title</note>
+      </trans-unit>
+      <trans-unit id="40e8cd167be32660aa5d0033cdcfda99388a8b55" resname="ibexa_platform_welcome_page.help.troubleshooting">
+        <source>Troubleshooting</source>
+        <target state="new">Troubleshooting</target>
+        <note>key: ibexa_platform_welcome_page.help.troubleshooting</note>
+      </trans-unit>
+      <trans-unit id="497d5e21605219b054c0a854ae0ef681b9b03a99" resname="ibexa_platform_welcome_page.hero.go_to_cohesivo">
+        <source>Go to Cohesivo</source>
+        <target state="new">Go to Cohesivo</target>
+        <note>key: ibexa_platform_welcome_page.hero.go_to_cohesivo</note>
+      </trans-unit>
+      <trans-unit id="74b2a392beebe5266457ca3f0771c8bd40bf3713" resname="ibexa_platform_welcome_page.hero.lead">
+        <source>Your installation is complete. Follow the recommended steps below to configure your project and start building.</source>
+        <target state="new">Your installation is complete. Follow the recommended steps below to configure your project and start building.</target>
+        <note>key: ibexa_platform_welcome_page.hero.lead</note>
+      </trans-unit>
+      <trans-unit id="0b44026ffe0c535c00c95134bcf3ec52dd8f4bf1" resname="ibexa_platform_welcome_page.hero.logo">
+        <source>Cohesivo by Ibexa</source>
+        <target state="new">Cohesivo by Ibexa</target>
+        <note>key: ibexa_platform_welcome_page.hero.logo</note>
+      </trans-unit>
+      <trans-unit id="b2e53b945d9e5feb7273832df3960ecd3f7df446" resname="ibexa_platform_welcome_page.hero.open_documentation">
+        <source>Open documentation</source>
+        <target state="new">Open documentation</target>
+        <note>key: ibexa_platform_welcome_page.hero.open_documentation</note>
+      </trans-unit>
+      <trans-unit id="240fca7d0a0a9f3ba29593716bc8493fc608bc80" resname="ibexa_platform_welcome_page.hero.title">
+        <source>Cohesivo is ready</source>
+        <target state="new">Cohesivo is ready</target>
+        <note>key: ibexa_platform_welcome_page.hero.title</note>
+      </trans-unit>
+      <trans-unit id="df06ea13b6dc1978c40eadec61d9f02625e26d86" resname="ibexa_platform_welcome_page.infrastructure.action">
+        <source>Explore guide</source>
+        <target state="new">Explore guide</target>
+        <note>key: ibexa_platform_welcome_page.infrastructure.action</note>
+      </trans-unit>
+      <trans-unit id="7e7a2b5b0e685672364c14982f9ada06a2e8b408" resname="ibexa_platform_welcome_page.infrastructure.description">
+        <source>Set up caching, backups, background tasks and monitoring, so your project is ready for production.</source>
+        <target state="new">Set up caching, backups, background tasks and monitoring, so your project is ready for production.</target>
+        <note>key: ibexa_platform_welcome_page.infrastructure.description</note>
+      </trans-unit>
+      <trans-unit id="dbbe55e86cc6badfe0a51657c0e788d9d016cc04" resname="ibexa_platform_welcome_page.infrastructure.title">
+        <source>Infrastructure and maintenance</source>
+        <target state="new">Infrastructure and maintenance</target>
+        <note>key: ibexa_platform_welcome_page.infrastructure.title</note>
+      </trans-unit>
+      <trans-unit id="109854c0e72fad3fc4c50942cc56a9f403b5abd1" resname="ibexa_platform_welcome_page.resources.apis.action">
+        <source>Explore APIs</source>
+        <target state="new">Explore APIs</target>
+        <note>key: ibexa_platform_welcome_page.resources.apis.action</note>
+      </trans-unit>
+      <trans-unit id="87db770dae6116c954feefed27f8b8471b5f4659" resname="ibexa_platform_welcome_page.resources.apis.description">
+        <source>Build headless experiences and integrations with REST, GraphQL or the PHP API.</source>
+        <target state="new">Build headless experiences and integrations with REST, GraphQL or the PHP API.</target>
+        <note>key: ibexa_platform_welcome_page.resources.apis.description</note>
+      </trans-unit>
+      <trans-unit id="943fcf137bea41edb7cafe354f44b946689f5c72" resname="ibexa_platform_welcome_page.resources.apis.title">
+        <source>APIs</source>
+        <target state="new">APIs</target>
+        <note>key: ibexa_platform_welcome_page.resources.apis.title</note>
+      </trans-unit>
+      <trans-unit id="259b5d6964ff52ac6890c3c3c0600a6ab091c056" resname="ibexa_platform_welcome_page.resources.first_steps.action">
+        <source>Explore first steps</source>
+        <target state="new">Explore first steps</target>
+        <note>key: ibexa_platform_welcome_page.resources.first_steps.action</note>
+      </trans-unit>
+      <trans-unit id="e7405b9f81921b3401405c4501faaa70fc5a9b10" resname="ibexa_platform_welcome_page.resources.first_steps.description">
+        <source>Set up your content model, templates and SiteAccesses, then replace this welcome page.</source>
+        <target state="new">Set up your content model, templates and SiteAccesses, then replace this welcome page.</target>
+        <note>key: ibexa_platform_welcome_page.resources.first_steps.description</note>
+      </trans-unit>
+      <trans-unit id="817dcd52476b0c83d87b7aca258a9eda367769e1" resname="ibexa_platform_welcome_page.resources.first_steps.title">
+        <source>First steps</source>
+        <target state="new">First steps</target>
+        <note>key: ibexa_platform_welcome_page.resources.first_steps.title</note>
+      </trans-unit>
+      <trans-unit id="91a091a91612a43dc7e2725649901079c9b6b4a4" resname="ibexa_platform_welcome_page.resources.security.action">
+        <source>View checklist</source>
+        <target state="new">View checklist</target>
+        <note>key: ibexa_platform_welcome_page.resources.security.action</note>
+      </trans-unit>
+      <trans-unit id="21a413e98b4250c4e32e22e836152ceb4519663b" resname="ibexa_platform_welcome_page.resources.security.description">
+        <source>Review the recommended security measures before you deploy to production.</source>
+        <target state="new">Review the recommended security measures before you deploy to production.</target>
+        <note>key: ibexa_platform_welcome_page.resources.security.description</note>
+      </trans-unit>
+      <trans-unit id="81b9edc20086f1efb8cfe5ee4dc69c195f64ec9d" resname="ibexa_platform_welcome_page.resources.security.title">
+        <source>Security checklist</source>
+        <target state="new">Security checklist</target>
+        <note>key: ibexa_platform_welcome_page.resources.security.title</note>
+      </trans-unit>
+      <trans-unit id="88d4d6ac105e903c14af96d114ff8e712da1a3ca" resname="ibexa_platform_welcome_page.resources.subtitle">
+        <source>Recommended resources to build, configure and extend your project.</source>
+        <target state="new">Recommended resources to build, configure and extend your project.</target>
+        <note>key: ibexa_platform_welcome_page.resources.subtitle</note>
+      </trans-unit>
+      <trans-unit id="aabd04e82e67dd1e2bd580b7ccf19a5e6edd6fc7" resname="ibexa_platform_welcome_page.resources.title">
+        <source>Developer resources</source>
+        <target state="new">Developer resources</target>
+        <note>key: ibexa_platform_welcome_page.resources.title</note>
+      </trans-unit>
+      <trans-unit id="14e34e01af2f54aee4dfcb62d2bf06125276559c" resname="ibexa_platform_welcome_page.resources.tutorial.action">
+        <source>Start tutorial</source>
+        <target state="new">Start tutorial</target>
+        <note>key: ibexa_platform_welcome_page.resources.tutorial.action</note>
+      </trans-unit>
+      <trans-unit id="48c9388c2f4043ccd6dd01d5fce0e6ea82251f07" resname="ibexa_platform_welcome_page.resources.tutorial.description">
+        <source>Build your first site step by step, from content model to frontend templates.</source>
+        <target state="new">Build your first site step by step, from content model to frontend templates.</target>
+        <note>key: ibexa_platform_welcome_page.resources.tutorial.description</note>
+      </trans-unit>
+      <trans-unit id="6fbb998df59fd85f0a90c9491a2042822a2d6df2" resname="ibexa_platform_welcome_page.resources.tutorial.title">
+        <source>Beginner tutorial</source>
+        <target state="new">Beginner tutorial</target>
+        <note>key: ibexa_platform_welcome_page.resources.tutorial.title</note>
+      </trans-unit>
+      <trans-unit id="b7307cbae4ad2384d9dbf8be784e5f2373c1de3e" resname="ibexa_platform_welcome_page.resources.whats_new.action">
+        <source>Read release notes</source>
+        <target state="new">Read release notes</target>
+        <note>key: ibexa_platform_welcome_page.resources.whats_new.action</note>
+      </trans-unit>
+      <trans-unit id="c686c3c442c6ad91117494a36109cfa329add641" resname="ibexa_platform_welcome_page.resources.whats_new.description">
+        <source>See new features, deprecations and breaking changes in this release.</source>
+        <target state="new">See new features, deprecations and breaking changes in this release.</target>
+        <note>key: ibexa_platform_welcome_page.resources.whats_new.description</note>
+      </trans-unit>
+      <trans-unit id="6fbc664a1163cd1312c77cb12896b76182ea6927" resname="ibexa_platform_welcome_page.resources.whats_new.title">
+        <source>What’s new in %version%</source>
+        <target state="new">What’s new in %version%</target>
+        <note>key: ibexa_platform_welcome_page.resources.whats_new.title</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
